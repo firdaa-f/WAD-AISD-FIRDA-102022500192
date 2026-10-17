@@ -1,0 +1,57 @@
+body {
+    font-family: Arial;
+    margin: 30px;
+    background-color: beige;
+}
+
+h1 {
+    text-align: center;
+}
+
+.form {
+    background-color: whitesmoke;
+    padding: 20px;
+    width: 500px;
+    margin: auto;
+    border: 1px solid #ccc;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+}
+
+input, select,
+textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+}
+
+textarea {
+    height: 80px;
+}
+
+button {
+    margin-top: 15px;
+    padding: 8px 20px;
+    background-color: chocolate;
+    color: white;
+    border: none;
+}
+
+table {
+    width: 100%;
+    background-color: white;
+    border-collapse: collapse;
+}
+
+th,td {
+    border: 1px solid #999;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #ddd;
+}
